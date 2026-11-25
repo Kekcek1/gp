@@ -5,7 +5,7 @@
 | Проект | Что внутри | Вход |
 |---|---|---|
 | **Новела** | «Призраки Везенбергского квартала» — визуальная новелла, 5 серий, 3 финала | [`novela/`](novela/) |
-| **Яндекс Игры** | Каталог из четырёх браузерных игр | [`yandex/`](yandex/) |
+| **Яндекс Игры** | Каталог из пяти браузерных игр | [`yandex/`](yandex/) |
 
 ## Игры каталога
 
@@ -15,6 +15,7 @@
 | 02 | **Сияние рифа** / Reef Glow | головоломка «три в ряд» | [`yandex/reef-glow/`](yandex/reef-glow/) |
 | 03 | **Астрощит** / Astroshield | космическая аркада-оборона | [`yandex/astroshield/`](yandex/astroshield/) |
 | 04 | **Звездолов** / Starhook | атмосферная рыбалка | [`yandex/starhook/`](yandex/starhook/) |
+| 05 | **Сад Лучей** / Garden of Rays | головоломка со светом и зеркалами | [`yandex/garden-of-rays/`](yandex/garden-of-rays/) |
 
 ## Структура
 
@@ -26,6 +27,7 @@ yandex/pulsebound/      игра 1 — runtime-файлы
 yandex/reef-glow/       игра 2 — runtime-файлы
 yandex/astroshield/     игра 4 — runtime-файлы
 yandex/starhook/        игра 5 — runtime-файлы
+yandex/garden-of-rays/  «Сад Лучей» — runtime-файлы
 assets/                 общие стили, скрипты, шрифты, обложки
 server.mjs              локальный статический сервер
 ```
@@ -62,6 +64,8 @@ node server.mjs
 
 - Новела: `G:\01_Проекты\Novela\NovelaНароботки\2.0.0\website` (копия 2.0.0).
 - Игры: `G:\01_Проекты\Игры\05_Яндекс_игры\1+`, `2+`, `4+\src`, `5+`.
+- «Сад Лучей»: `G:\sessions\2026-11-25\artifacts\garden-of-rays` (сборка
+  `G:\sessions\astra-game-site`, адаптирована для GitHub Pages).
 
 Скопированы только файлы, необходимые для запуска в браузере. Исходные проекты,
 инструменты, документация, промо-материалы и `node_modules` не изменялись.

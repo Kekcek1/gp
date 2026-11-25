@@ -1345,6 +1345,9 @@ ol {
 .game-card--star {
   --accent: #fcd34d;
 }
+.game-card--garden {
+  --accent: #ffd05a;
+}
 
 .game-card:hover {
   transform: translateY(-5px);
